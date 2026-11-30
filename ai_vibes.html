@@ -1,0 +1,201 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>AI Vibes</title>
+
+		<link rel="stylesheet" href="css/reset.css">
+		<link rel="stylesheet" href="css/reveal.css">
+		<link rel="stylesheet" href="css/uml.css">				
+		<!-- emoji style -->
+		<link href="https://emoji-css.afeld.me/emoji.css" rel="stylesheet">
+		<!-- Theme used for syntax highlighting of code -->
+		<link rel="stylesheet" href="lib/css/zenburn.css">
+
+		<!-- Printing and PDF exports -->
+		<script>
+			var link = document.createElement( 'link' );
+			link.rel = 'stylesheet';
+			link.type = 'text/css';
+			link.href = window.location.search.match( /print-pdf/gi ) ? 'css/print/pdf.css' : 'css/print/paper.css';
+			document.getElementsByTagName( 'head' )[0].appendChild( link );
+		</script>
+		<!-- Theme for emoji styles -->
+		<script src="https://twemoji.maxcdn.com/v/latest/twemoji.min.js" crossorigin="anonymous"></script>
+		
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+			
+				<section>
+					<h3 style="text-align:left;"><br><br><br><i class="em-svg em-robot_face" aria-role="presentation" aria-label="ROBOT FACE"></i>  A Gentle Introduction  </h3> <h4 style="text-align:left;"> Vibe Coding and Other AI Decision-Support Tools in Research Visualization</h4>
+					<hr>
+					<p style="text-align:center;font-size:85%">Meg Miller - GIS & Research Visualization Librarian</p><br>
+					<br>
+					<p style="text-align:right;font-size:75%;">slides: <a href = "https://bit.ly/AI_vibes target="_blank">bit.ly/AI_vibes </a></p>
+					 
+					<aside class="notes">
+					</aside>
+				</section>
+				
+				<section>
+					<h4 style="text-align:left;"> <i class="em-svg em-mag_right" aria-role="presentation" aria-label="RIGHT-POINTING MAGNIFYING GLASS"></i>  <em> AI Disclosure statement  </em></h4>
+					<br>
+					<p style='font-size:85%; text-indent: 5px;'>This teaching session plan was developed with assistance from Claude (Anthropic, Claude Sonnet 5.5, November 2026). Claude was used to propose time allocations and to suggest how to divide the session into timed segments (e.g., lecture, discussion, activities). I reviewed, modified, and approved all suggested timings and structures based on my learning objectives and experience. I take full responsibility for the final session design and its accuracy.</p>
+					<aside class="notes">
+					I'm a chatty person, and sometimes in these sessions I lose track of time.
+					</aside>
+				</section>
+				
+				<section>
+					<h4><i class="em-svg em-brain" aria-role="presentation" aria-label="BRAIN"></i> What we're doing today </h4><hr>
+						<div style="text-align:left;">
+							<ul style='font-size:85%; text-indent: 5px;'>
+								<li>Try AI as a thinking partner for visualization ideas</li> 
+								<li>Build a simple prototype by describing what you want</li>
+								<li>Check what the tool gives you, with curiosity and skepticism</li>
+							</ul>
+						</div>
+					<aside class="notes"> 
+					Notes: Set a low-pressure tone. "Bad output is useful output today."
+					</aside>
+				</section>
+				
+				<section>
+					<h4><i class="em-svg em-memo" aria-role="presentation" aria-label="MEMO"></i> Our setup today:</h4><hr>
+						<div style="text-align:left;">
+							<ul style='font-size:85%; text-indent: 5px;'>
+								<li><strong>Python in Google Colab:</strong> runs in your browser, nothing to install)</li> 
+								<li>The data is already loaded for you</li>
+								<li><strong>Plan B:</strong> if Colab gives you trouble, ask for a single HTML file instead</li>
+								<li>Pairs share: only one working setup is needed</li>
+							</ul>
+						</div>
+					<aside class="notes"> 
+					Notes: Show where the template notebook is and how to save a copy. Say the switch rule out loud.
+					</aside>
+				</section>
+				
+				<section>
+					<h4><i class="em-svg em-brain" aria-role="presentation" aria-label="BRAIN"></i> What is vibe coding </h4><hr>
+						<div style="text-align:left;">
+							<ul style='font-size:85%; text-indent: 5px;'>
+								<li>Describing what you want in plain language and letting AI write the code</li> 
+								<li>You steer by running it, looking at the result, and asking for changes</li>
+								<li>Good for: quick prototypes, exploring ideas, learning what's possible</li>
+								<li>Not the same as understanding the code, "it runs" is not "it's right"</li>
+							</ul>
+						</div>
+					<aside class="notes"> 
+					Notes: Use one concrete example from the notebook. Mention that we'll audit what the code actually did to the data.
+					</aside>
+				</section>
+				
+				<section>
+					<h4><i class="em-svg em-bulb" aria-role="presentation" aria-label="ELECTRIC LIGHT BULB"></i> Other ways to use AI for decisions </h4><hr>
+						<div style="text-align:left;">
+							<ul style='font-size:85%; text-indent: 5px;'>
+								<li>Other ways to use AI for decisions</li> 
+								<li>Critiquing a draft figure</li>
+								<li>Explaining unfamiliar code or a chart's design choices</li>
+								<li>Suggesting accessibility or colour improvements</li>
+							</ul>
+						</div>
+					<aside class="notes"> 
+					Notes: These need no coding at all. Often the most useful starting point.
+					</aside>
+				</section>
+				
+				<section>
+					<h4><i class="em-svg em-compression" aria-role="presentation" aria-label=""></i> What these tools can and can't do </h4><hr>
+						<div style="text-align:left;">
+							<ul style='font-size:85%; text-indent: 5px;'>
+								<li><strong>Can:</strong> generate options fast, draft code, explain concepts</li> 
+								<li><strong>Can't:</strong> know your data, your field's conventions, or your audience</li>
+								<li><strong>Risk:</strong> confident, fluent answers that are wrong or invented</li>
+								<li><strong>Note:</strong> Authority comes from verification, not tone</li>
+							</ul>
+						</div>
+					<aside class="notes"> 
+					Notes: Tie to the "authority" objective. Ask: what makes something credible?
+					</aside>
+				</section>
+				
+				<section>
+					<h4><i class="em-svg em-question" aria-role="presentation" aria-label="BLACK QUESTION MARK ORNAMENT"></i> Whose defaults? Who pays?</h4><hr>
+						<div style="text-align:left;">
+							<ul style='font-size:85%; text-indent: 5px;'>
+								<li>Tools reflect the data and choices they were built from, which can privilege some voices and conventions</li> 
+								<li>Free tiers have trade-offs: data use, limits, changing terms</li>
+								<li>Knowledge and tools are commodities, so know what you're giving up</li>
+							</ul>
+						</div>
+					<aside class="notes"> 
+					Notes: Keep it brief and concrete. Invite people to check the terms of the tool they're using.
+					</aside>
+				</section>
+				
+
+				<section>
+					<h4><i class="em-svg em-turtle" aria-role="presentation" aria-label="TURTLE"></i> Making a decision with intention</h4><hr>
+						<div style="text-align:left;">
+							<ul style='font-size:85%; text-indent: 5px;'>
+								<li>What matters most to me here? (honesty, credit, access, craft)</li> 
+								<li>Who is affected, and what would they want to know?</li>
+								<li>Could I explain and defend how I used it?</li>
+								<li>What do my deadlines, budget, and rules realistically allow?</li>
+							</ul>
+						</div>
+					<aside class="notes"> 
+					Notes: This previews the worksheet. These are questions, not rules.
+					</aside>
+				</section>
+
+				<section>
+					<h4><i class="em-svg em-memo" aria-role="presentation" aria-label="MEMO"></i> Your three jobs today</h4><hr>
+						<div style="text-align:left;">
+							<ul style='font-size:85%; text-indent: 5px;'>
+								<li><strong>Ask:<strong> brainstorm and prototype</li> 
+								<li><strong>Check:</strong> verify against your data and your field</li>
+								<li><strong>Notice:</strong> what did it assume, and who does it leave out?</li>
+								<li>No right answers, and disagreement is useful</li>
+							</ul>
+						</div>
+					<aside class="notes"> 
+					</aside>
+				</section>
+				
+				<section>
+					<h3><i class="em-svg em-robot_face" aria-role="presentation" aria-label="ROBOT FACE"></i>  <i class="em-svg em-heart" aria-role="presentation" aria-label="HEAVY BLACK HEART"></i></h3>
+					<hr>
+					<br>
+					<a href = "mailto:meg.miller@umanitoba.ca" target="_blank">meg.miller@umanitoba.ca</a><br><br>
+					slides: <a href = "https://bit.ly/AI_vibes" target="_blank">bit.ly/AI_vibes</a>
+					<aside class="notes">
+						Thanks for coming!
+					</aside>
+				</section>		
+			</div>
+		</div>
+
+		<script src="js/reveal.js"></script>
+
+		<script>
+			// More info about config & dependencies:
+			// - https://github.com/hakimel/reveal.js#configuration
+			// - https://github.com/hakimel/reveal.js#dependencies
+			Reveal.initialize({
+				dependencies: [
+					{ src: 'plugin/markdown/marked.js' },
+					{ src: 'plugin/markdown/markdown.js' },
+					{ src: 'plugin/reveald3.js' },
+					{ src: 'plugin/notes/notes.js', async: true },
+					{ src: 'plugin/highlight/highlight.js', async: true }
+				]
+			});
+		</script>
+	</body>
+</html>
